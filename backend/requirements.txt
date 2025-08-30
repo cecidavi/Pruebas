@@ -1,0 +1,7 @@
+Django>=5.0
+djangorestframework
+django-cors-headers
+psycopg[binary]>=3.2
+python-dotenv
+djangorestframework-simplejwt
+drf-spectacular
